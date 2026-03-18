@@ -1,0 +1,24 @@
+<div class="home-container">
+  @if (loading) {
+    <mat-spinner diameter="48"></mat-spinner>
+  } @else if (error) {
+    <mat-card>
+      <mat-card-header>
+        <mat-card-title>Error</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <p>{{ error }}</p>
+      </mat-card-content>
+    </mat-card>
+  } @else if (response) {
+    <mat-card>
+      <mat-card-header>
+        <mat-card-title>API Connected</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <p>{{ response.message }}</p>
+        <p class="timestamp">{{ response.timestamp }}</p>
+      </mat-card-content>
+    </mat-card>
+  }
+</div>

@@ -1,0 +1,35 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+logs/
+
+# NuGet
+*.nupkg
+**/packages/
+
+# Node / Angular
+node_modules/
+.angular/
+dist/
+.pnpm-store/
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Environment
+.env
+*.local
